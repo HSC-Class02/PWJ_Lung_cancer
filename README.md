@@ -1,5 +1,10 @@
 # 국내 흡연율과 폐암 발생 추이 통계 분석
 
+## 📊 대시보드 바로가기
+[![대시보드 바로가기](https://img.shields.io/badge/📊%20통계%20대시보드-바로가기-blue?style=for-the-badge)](https://hsc-class02.github.io/PWJ_Lung_cancer/)
+
+**대시보드 URL:** https://hsc-class02.github.io/PWJ_Lung_cancer/
+
 ## 탐구 주제
 **국내 흡연자 비율과 폐암 발병률(발생 추이)의 통계적 비교**, 그리고 담배 속 발암물질이 폐세포 DNA를 손상시키는 생물학적 기전.
 
