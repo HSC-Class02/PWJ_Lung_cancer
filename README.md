@@ -29,3 +29,9 @@ python scripts/analyze.py
 - 국가 지표 흡연율: https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?stts_cd=423701
 - 국가암정보센터: https://www.cancer.go.kr/lay1/S1T639C641/contents.do
 - KOSIS: https://kosis.kr
+
+## 웹 대시보드 (Streamlit)
+- 대시보드 앱: `app.py`
+- 배포: Streamlit Community Cloud에서 이 저장소를 선택하고 Main file path에 `app.py`를 지정해 배포하세요.
+- 배포 서비스: https://share.streamlit.io/
+- 배포가 완료되면 생성된 웹 주소를 이 README와 발표 자료에 추가하세요.
